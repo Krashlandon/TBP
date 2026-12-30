@@ -1,8 +1,8 @@
-{"title":"Die Hard",
-  "duration":7926.96,
+{"title":"Harry Potter And The Sorcerer's Stone",
+  "duration":9141.51,
   "sources":[
     {
-      "url":"https://customer-lxf8kvzlakfb6lz6.cloudflarestream.com/c3a6b676dea0873ddac09627d6e94890/manifest/video.m3u8",
+      "url":"https://customer-lxf8kvzlakfb6lz6.cloudflarestream.com/9715fe65cafcd9c79c72354a82af3e82/manifest/video.m3u8",
       "contentType":"application/x-mpegURL",
       "quality":1080
     }
